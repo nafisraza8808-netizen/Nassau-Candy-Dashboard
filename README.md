@@ -52,3 +52,7 @@ To transform raw sales data into meaningful business insights using Python and i
 **Mohammad Nafees**
 
 GitHub: [nafisraza8808-netizen](https://github.com/nafisraza8808-netizen)
+## Project Explanation Video
+
+[Watch Dassu Candy Project Video](https://youtu.be/x0B44ahJZL8?si=SZuYN_fp76tdudOc)
+
